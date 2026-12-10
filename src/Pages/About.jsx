@@ -21,7 +21,7 @@ export default function About() {
           </div>
         ))}
       </div>
-      <p className="muted" style={{ marginTop: 28 }}>Built with React, Chart.js, Express and MongoDB by <a href="https://digvijaykarande.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Digvijay Karande</a>.</p>
+      <p className="muted" style={{ marginTop: 28 }}>Built with React, Chart.js, Express and MongoDB .</p>
     </div>
   );
 }
